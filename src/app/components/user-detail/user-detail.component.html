@@ -1,0 +1,17 @@
+<h2>Detail Comp</h2> Hello
+@if(this.userDetailService.searchResultSubject | async; as searchResults) {
+  <!-- {{searchResults | json}} -->
+  <!-- @for(res of searchResults; track res.id) {
+    <div>
+      <p>Name: {{ res.name }}</p>
+      <p>Email: {{ res.email }}</p>
+    </div>
+  } -->
+
+
+  <cdk-virtual-scroll-viewport itemSize="50" class="viewport">
+      <div *cdkVirtualFor="let user of searchResults; trackBy: trackById" class="item">
+        {{ user.name }}
+      </div>
+    </cdk-virtual-scroll-viewport>
+}

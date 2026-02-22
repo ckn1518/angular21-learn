@@ -1,0 +1,38 @@
+.user-container {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.user-container h2 {
+  margin-top: 0;
+}
+
+.user-container ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.user-container li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.user-container li:last-child {
+  border-bottom: none;
+}
+
+.userProfile {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  h1 {
+    color: black;
+    font-size: 24px;
+  }
+}
+.profile {
+  display: flex;
+  flex-direction: column;
+}

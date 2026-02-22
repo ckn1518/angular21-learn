@@ -1,0 +1,36 @@
+<div class="user-container">
+  @if(userProfile$ | async; as user){
+    <article class="userProfile">
+      <h1>User Profile from API</h1>
+      <div class="profile">
+        <h3 arial-label="User Name">Name: {{user.name}}</h3>
+        <h3 arial-label="User Email">Email: {{user.email}}</h3>
+        <h3 arial-label="User Role">Role: {{user.role}}</h3>
+        <img src="{{user.avatar}}" alt="User Avatar" width="100" height="100"/>
+      </div>
+    </article>
+}
+
+<br>
+<select id="userSelector"
+          class="user-selector__select" (change)="onSelect($any($event))">
+    @for(user of _users$ | async; track user.id) {
+            <option [value]="user.id" >
+              {{user.name}}, {{user.age}}
+            </option>
+    }
+  </select>
+
+  <input type="checkbox" [value]="isChecked" id="exampleCheckbox" (change)="onCheckboxChange($any($event))" />
+</div>
+
+<app-user-detail></app-user-detail>
+
+<!-- <div>
+  <h2>Detail Comp in User</h2>
+  @if(selectedSub$ | async; as vm) {
+    <p class="user-detail-item">{{ vm | json }}</p>
+    <p>{{ vm?.name }}</p>
+  }
+
+</div> -->

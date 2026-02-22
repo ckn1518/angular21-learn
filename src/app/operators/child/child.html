@@ -1,0 +1,16 @@
+<input type="text">
+<p>child works! Hello</p>
+<!-- {{name()}} -->
+<input type="text" [value]="name()" (input)="name.set($any($event.target).value); onDataChange($any($event.target).value)" />
+
+Quantity: {{ quantity() }}
+<select [ngModel]="quantity()" (change)="onQuantityChange($any($event.target).value)">
+
+   @for(q of qtyAvailable(); track q) {
+      <option [value]="q">
+      {{ q }}
+      </option>
+    }
+</select>
+
+comp {{computedQty()}}

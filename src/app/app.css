@@ -1,0 +1,30 @@
+.nav-header {
+  display: flex;
+  gap: 2rem;
+  position: sticky;
+  top: 0;
+  width: 100%;       /* Spans the full width of the screen */
+  z-index: 1000;
+  background-color: aquamarine;
+  justify-content: start;
+  align-items: center;
+  padding: 1rem 5%;
+}
+
+
+.nav-links-header {
+  display: flex;
+  gap: 2rem;
+   a {
+    font-size: 14px;
+    color: black;
+    padding: 10px;
+   }
+}
+
+ :host  a:hover {
+  background-color: lightgreen;
+  color: white;
+}
+
+

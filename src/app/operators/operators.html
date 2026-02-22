@@ -1,0 +1,53 @@
+<div class="operators-container">
+  <h1>RxJS Operators</h1>
+  <div class="operators-grid">
+    <div *ngFor="let operator of operators" class="operator-card">
+      <h3>{{ operator.name }}</h3>
+      <p>{{ operator.description }}</p>
+    </div>
+  </div>
+</div>
+<img #avatar src="profile-thumb.jpg" alt="User Avatar" />
+<!-- @defer() {} -->
+<!-- @defer (on timer(3000)) { -->
+ <!-- @defer(on interaction(triggerBtn)) { -->
+<!-- @defer(on hover(avatar); prefetch on idle) { -->
+ <!-- @defer(on viewport(avatar)) { -->
+@defer(when isVisible) {
+
+  <app-child [name]="(childData())" (dataChanged)="onChildDataChanged($event)"></app-child>
+  <div class="deferred-content">
+    <h2>Deferred Content Loaded</h2>
+    <p>This content was loaded after a delay to demonstrate the use of the </p>
+  </div>
+}@placeholder {
+  placeholder
+  <button #triggerBtn>Button</button>
+}
+
+<!-- @if(users$ | async; as users) {
+  <div>
+    <h2>Users</h2>
+    <ul>
+      @for(user of users; track user.id) {
+        <li class="user-item">{{ user.name }} - {{ user.email }}</li>
+      }
+    </ul>
+  </div>
+} -->
+
+<!-- @if(filteredItem$ | async; as item){
+  filter : {{ item }}
+} -->
+
+
+
+<!-- <select id="userSelector"
+          class="user-selector__select">
+    <option *ngFor="let user of _users$ | async"
+            [value]="user.id" >
+              {{user.name}}, {{user.age}}
+            </option>
+  </select>
+
+  <input type="checkbox" id="exampleCheckbox" (change)="onCheckboxChange()" /> -->
